@@ -13,17 +13,20 @@ The library targets tensor-product-state representations—primarily MPS and PEP
 
 > Note: This repository is intended as a foundation for test codes and benchmarking; the API may evolve as features are added.
 
-## Tensor Computing Interface (TCI)
+## Tensor Computing API (TCAPI)
 
-This project was originally developed in connection with the Tensor Computing Interface (TCI) project.
+TNBP uses the [public Tensor Computing API (TCAPI) specification](https://tensorcomputingapi.github.io/)
+for its tensor operations. TCAPI was previously named Tensor Computing Interface (TCI).
 
-For details, see:
+The TCAPI paper cites this repository as Ref. [76]:
 
 Sun, R.-Y., Shirakawa, T., Kohshiro, H., Sheng, D. N., Yunoki, S.  
-*Tensor Computing Interface: An Application-Oriented, Lightweight Interface for Portable High-Performance Tensor Network Applications*  
-https://arxiv.org/abs/2512.23917
+*Tensor computing application programming interface: An application-oriented, lightweight API for portable high-performance tensor network computations*
 
-TNBP uses the public TCAPI specification for its tensor operations.
+[APS Open Science **1**, 000214 (2026)](https://doi.org/10.1103/dmx5-95ny).
+Published 13 November 2026; selected as an **Editors' Suggestion**.
+
+The preprint is also available on [arXiv:2512.23917](https://arxiv.org/abs/2512.23917).
 
 ### Current TCAPI integration
 
@@ -120,20 +123,18 @@ contraction, boundary MPS and sampling, are listed in [the test guide](test/READ
 
 ## Citation
 
-If you use this code in your research, please cite:
+If you use this code in your research, please cite the TCAPI paper below.
+Software citation metadata for TNBP is provided in [CITATION.cff](CITATION.cff).
+
 ```bibtex
-@misc{Sun2025TCI,
-  title        = {Tensor Computing Interface: An Application-Oriented, Lightweight Interface for Portable High-Performance Tensor Network Applications},
+@article{Sun2026TCAPI,
+  title        = {Tensor computing application programming interface: An application-oriented, lightweight {API} for portable high-performance tensor network computations},
   author       = {Rong-Yang Sun and Tomonori Shirakawa and Hidehiko Kohshiro and D. N. Sheng and Seiji Yunoki},
-  year         = {2025},
-  eprint       = {2512.23917},
-  archivePrefix= {arXiv},
-  primaryClass = {quant-ph}
+  journal      = {APS Open Science},
+  volume       = {1},
+  pages        = {000214},
+  year         = {2026},
+  doi          = {10.1103/dmx5-95ny},
+  url          = {https://doi.org/10.1103/dmx5-95ny}
 }
 ```
-
-## Authors
-
-- Tomonori Shirakawa
-- Rongyang Sun
-- Hidehiko Kohshiro
